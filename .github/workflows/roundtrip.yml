@@ -253,6 +253,14 @@ jobs:
         if: steps.mode.outputs.run_mode != 'LOOP_CLOSURE'
         uses: actions/configure-pages@v6
 
+      - name: Generate /api/v1/status.json
+        if: steps.mode.outputs.run_mode != 'LOOP_CLOSURE'
+        uses: kreier/status-api/.github/actions/generate-status@main
+        with:
+          site_dir: './dist'
+          build_type: 'node'
+          source_path: '.'
+
       - name: Upload GitHub Pages Artifact
         if: steps.mode.outputs.run_mode != 'LOOP_CLOSURE'
         uses: actions/upload-pages-artifact@v5
