@@ -3,6 +3,7 @@
 > A distributed, multi-account GitHub Actions benchmark and visualizer tracking execution time, scheduling jitter, and workflow propagation across a ring of repositories.
 
 [![License: Apache-2.0](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE)
+![GitHub Release](https://img.shields.io/github/v/release/kreier/roundtrip)
 
 ---
 
